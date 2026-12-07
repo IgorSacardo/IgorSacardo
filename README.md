@@ -1,8 +1,8 @@
-<h2 align="center">Eu sou o Igor, mas pode me chamar de Sacardo :)</h2>
-
 <p align="center">
-  <em>Dev backend em formação · Interior de SP</em>
+  <img src="Ativos/banner.png" alt="Igor Sacardo, dev backend em formação. Procurando o primeiro emprego em backend. Membro fundador e ex-presidente da Nexus Jr." width="100%">
 </p>
+
+<h2 align="center">Eu sou o Igor, mas pode me chamar de Sacardo :)</h2>
 
 <p align="center">
   <code>PHP</code> • <code>HTML</code> • <code>CSS</code> • <code>JavaScript</code>
