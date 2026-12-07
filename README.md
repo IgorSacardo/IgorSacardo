@@ -26,5 +26,5 @@
 - [**Site da Nexus Jr.**](https://www.nexusjr.com.br): PHP 8.1 sem framework, com MVC próprio, rotas em lista fechada e formulários protegidos contra CSRF, spam e excesso de envios. Hoje está no ar em versão estática, com os formulários desligados.
 
 <p align="center">
-  <em>Gosto de aproveitar o caminho, não só a linha de chegada.</em>
+  <em>Gosto de aproveitar o caminho, não só a linha de chegada. :coffee: </em>
 </p>
