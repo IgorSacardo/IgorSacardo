@@ -23,6 +23,7 @@
 
 ### 🛠️ Projetos
 
+- [**Pegadas**](https://github.com/IgorSacardo/pegadas-publico): meu TCC. Plataforma web gamificada para apoio às habilidades sociais de crianças e adolescentes com TEA, usada com um profissional mediando. API em Python com FastAPI e PostgreSQL, migrações com Alembic, login por cookie httpOnly, senhas com argon2id e testes com pytest. Frontend em Next.js. Apresentado no X CIC (2026).
 - [**Site da Nexus Jr.**](https://www.nexusjr.com.br): PHP 8.1 sem framework, com MVC próprio, rotas em lista fechada e formulários protegidos contra CSRF, spam e excesso de envios. Hoje está no ar em versão estática, com os formulários desligados.
 
 <p align="center">
